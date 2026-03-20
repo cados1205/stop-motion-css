@@ -1,0 +1,63 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px purple;
+}
+
+/* Estilo general de cajas */
+.caja {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Caja 1 */
+.caja1 {
+    background-color: #1e3a8a;
+    text-align: left;
+    text-indent: 30px;
+    line-height: 1.8;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.caja1 h2 {
+    text-decoration: underline;
+    font-style: italic;
+}
+
+/* Caja 2 */
+.caja2 {
+    background-color: #7c3aed;
+    text-align: center;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif, Geneva, sans-serif;
+}
+
+.caja2 h2 {
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Caja 3 */
+.caja3 {
+    background-color: #be185d;
+    text-align: right;
+    text-transform: capitalize;
+    line-height: 2;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.caja3 h2 {
+    text-shadow: 2px 2px 4px black;
+    font-style: oblique;
+}
